@@ -1,3 +1,43 @@
+### 2026-12-08  
+**Core 2.0.0**  
+**Shell 2.0.0**  
+**ShellExtensions 2.0.0**  
+**Sensors 2.0.0**  
+**ExtendedLinguisticServices 2.0.0**  
+- Target `net10.0-windows`, `net8.0-windows`, `net462`, `net472`, `net48`. Removed `netcoreapp3.1`, `net5.0-windows`, `net6.0-windows` and `net47` (`net462` covers .NET Framework 4.7)
+- Merge contre/Windows-API-Code-Pack-1.1: fix TaskDialog.DefaultButton being ignored, fix CommonFileDialogFilter keeping the first dot of an extension
+- ExplorerBrowser.PropertyBagName: pass the .NET 10 WinForms designer analyzer (WFO1000)
+- Ship the original license file in each package (the packages said MIT before)
+- New logo, one description per package, Source Link from the .NET SDK, repository moved from bau-global to doxa-labs
+- Publish from GitHub Actions with NuGet Trusted Publishing
+
+### 2022-07-11  
+**Core 1.1.8**  
+**Shell 1.1.8**  
+**ShellExtensions 1.1.8**  
+**Sensors 1.1.8**  
+**ExtendedLinguisticServices 1.1.8**  
+- Add .NET Framework 4.7 and 4.7.2 targets
+
+### 2022-06-14  
+**Core 1.1.7**  
+**Shell 1.1.7**  
+**ShellExtensions 1.1.7**  
+**Sensors 1.1.7**  
+**ExtendedLinguisticServices 1.1.7**  
+- Add .NET 6.0 (Windows only)
+- Fix the ExtendedLinguisticServices package id
+
+### 2023-06-11 (upstream: contre/Windows-API-Code-Pack-1.1, Microsoft-WindowsAPICodePack-* packages)  
+**Core 1.1.5**  
+**Shell 1.1.5**  
+**ShellExtensions 1.1.5**  
+**Sensors 1.1.5**  
+**ExtendedLinguisticServices 1.1.5**  
+- Fix TaskDialog.DefaultButton property is ignored
+- remove first dot in extension
+- update list of available target frameworks
+
 ### 2022-06-14  
 **Core 1.1.6**  
 **Shell 1.1.6**  

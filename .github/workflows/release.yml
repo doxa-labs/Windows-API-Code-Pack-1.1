@@ -1,0 +1,158 @@
+name: Release to NuGet
+
+# Publishes the five Microsoft-Windows10-APICodePack-* packages to nuget.org with Trusted Publishing:
+# GitHub gives this workflow a short-lived OIDC token, nuget.org trades it for an API key that lives
+# one hour. No API key is stored in the repository.
+#
+# Release:   git tag v2.0.0 && git push origin v2.0.0   (tag a commit on master; the tag must match <Version>)
+# Dry run:   Actions > Release to NuGet > Run workflow   (builds and packs, publishes nothing)
+#
+# One-time setup:
+#   GitHub > Actions tab: enable workflows (they are off by default in a fork)
+#   GitHub > Settings > Environments > New environment: nuget
+#   GitHub > Settings > Secrets and variables > Actions > New repository secret
+#     NUGET_USER = your nuget.org profile name (not your e-mail)
+#   nuget.org > your profile > Trusted Publishing > Add policy
+#     Policy owner:     doxa-labs        (the account that owns the packages)
+#     Repository Owner: doxa-labs
+#     Repository:       Windows-API-Code-Pack-1.1
+#     Workflow File:    release.yml
+#     Environment:      nuget
+
+on:
+  push:
+    tags: [ 'v*.*.*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SOLUTION: source/WindowsAPICodePack/WindowsAPICodePack.sln
+  # Core first: the other four depend on it
+  PACKAGES: Core Shell ShellExtensions Sensors ExtendedLinguisticServices
+
+jobs:
+  pack:
+    runs-on: windows-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0   # full history, to check the tag is on master
+
+      - name: Check the tagged commit is on master
+        if: github.ref_type == 'tag'
+        shell: bash
+        run: |
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/master; then
+            echo "::error::$GITHUB_REF_NAME points to a commit that is not on master. Merge the change through a PR first, then tag master."
+            exit 1
+          fi
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+
+      - name: Read the package version
+        id: version
+        shell: bash
+        run: |
+          versions=$(for p in $PACKAGES; do sed -n 's:.*<Version>\(.*\)</Version>.*:\1:p' "source/WindowsAPICodePack/$p/$p.csproj" | head -1; done | sort -u)
+          if [ "$(echo "$versions" | wc -l)" -ne 1 ] || [ -z "$versions" ]; then
+            echo "::error::The five csproj files must have the same <Version>. Found: $versions"
+            exit 1
+          fi
+          version=$versions
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if [ "$GITHUB_REF_TYPE" = "tag" ] && [ "$GITHUB_REF_NAME" != "v$version" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match <Version>$version</Version>. Tag v$version instead, or bump the version."
+            exit 1
+          fi
+          echo "Packing Windows API Code Pack $version"
+
+      - name: Build
+        run: dotnet build ${{ env.SOLUTION }} --configuration Release
+
+      - name: Pack
+        run: dotnet pack ${{ env.SOLUTION }} --configuration Release --no-build --output artifacts
+
+      - name: Check all packages were created
+        shell: bash
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          for p in $PACKAGES; do
+            nupkg="artifacts/Microsoft-Windows10-APICodePack-$p.$VERSION.nupkg"
+            test -f "$nupkg" || { echo "::error::$nupkg was not created"; exit 1; }
+            test -f "${nupkg%.nupkg}.snupkg" || { echo "::error::Symbol package for $p was not created"; exit 1; }
+          done
+          ls -l artifacts
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: packages
+          path: artifacts/*
+          if-no-files-found: error
+
+  publish:
+    # only a pushed version tag publishes; a manual run stops after packing
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: pack
+    runs-on: ubuntu-latest
+    environment: nuget
+    permissions:
+      id-token: write   # lets GitHub issue the OIDC token nuget.org checks
+      contents: write   # creates the GitHub release
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: packages
+          path: artifacts
+
+      - name: Check the NUGET_USER secret
+        env:
+          NUGET_USER: ${{ secrets.NUGET_USER }}
+        run: |
+          if [ -z "$NUGET_USER" ]; then
+            echo "::error::Add the repository secret NUGET_USER with your nuget.org profile name."
+            exit 1
+          fi
+
+      - name: NuGet login (OIDC to a one-hour API key)
+        uses: NuGet/login@v1
+        id: login
+        with:
+          user: ${{ secrets.NUGET_USER }}
+
+      - name: Push to nuget.org
+        # the matching .snupkg next to each .nupkg is pushed to the symbol server too
+        env:
+          NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
+          VERSION: ${{ needs.pack.outputs.version }}
+        run: |
+          for p in $PACKAGES; do
+            dotnet nuget push "artifacts/Microsoft-Windows10-APICodePack-$p.$VERSION.nupkg" \
+              --api-key "$NUGET_API_KEY" \
+              --source https://api.nuget.org/v3/index.json \
+              --skip-duplicate
+          done
+
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.pack.outputs.version }}
+        run: |
+          # a re-run after a successful push only refreshes the assets
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" artifacts/* --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" artifacts/* \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "Windows API Code Pack $VERSION" \
+              --generate-notes \
+              --verify-tag
+          fi
