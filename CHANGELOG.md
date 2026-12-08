@@ -1,3 +1,15 @@
+### Unreleased  
+**Core 2.0.1**  
+**Shell 2.0.1**  
+**ShellExtensions 2.0.1**  
+**Sensors 2.0.1**  
+**ExtendedLinguisticServices 2.0.1**  
+- Build without warnings: 140 warnings (43 distinct) fixed, no change in behavior
+- Code Access Security attributes and calls compile only for .NET Framework, where they still apply
+- Serialization constructors are marked obsolete on .NET 8+ (SYSLIB0051), like the .NET base exceptions
+- Remove dead code that the compiler flagged as always true or always false
+- Fix misplaced XML doc comments, remove 75 leftover "Unmerged change" comment blocks
+
 ### 2026-12-08  
 **Core 2.0.0**  
 **Shell 2.0.0**  
