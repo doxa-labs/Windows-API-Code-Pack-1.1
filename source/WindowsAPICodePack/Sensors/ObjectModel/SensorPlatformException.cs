@@ -44,6 +44,9 @@ namespace Microsoft.WindowsAPICodePack.Sensors
         /// </summary>
         /// <param name="info">The System.Runtime.Serialization.SerializationInfo associated with this exception.</param>
         /// <param name="context">A System.Runtime.Serialization.StreamingContext that represents the context of this exception.</param>
+#if NET8_0_OR_GREATER
+        [System.Obsolete("This API supports obsolete formatter-based serialization. It should not be called or extended by application code.", DiagnosticId = "SYSLIB0051", UrlFormat = "https://aka.ms/dotnet-warnings/{0}")]
+#endif
         protected SensorPlatformException(SerializationInfo info, StreamingContext context)
             : base(info, context)
         {

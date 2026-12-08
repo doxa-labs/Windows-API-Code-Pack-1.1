@@ -35,8 +35,6 @@ namespace Microsoft.WindowsAPICodePack.ApplicationServices
         /// to be passed to the callback method.
         /// </summary>
         /// <value>A <see cref="RecoveryData"/> object.</value>
-
-        public uint PingInterval => pingInterval;
         public RecoveryData RecoveryData => recoveryData;
 
         /// <summary>
@@ -48,6 +46,7 @@ namespace Microsoft.WindowsAPICodePack.ApplicationServices
         /// The recovery ping interval is specified in milliseconds. By default, the interval is 5 seconds. If you specify zero, the default
         /// interval is used.
         /// </remarks>
+        public uint PingInterval => pingInterval;
 
         /// <summary>Returns a string representation of the current state of this object.</summary>
         /// <returns>A <see cref="System.String"/> object.</returns>

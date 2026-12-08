@@ -59,9 +59,6 @@ namespace Microsoft.WindowsAPICodePack.Shell
         /// <summary>Makes the background of current window transparent</summary>
         public void SetAeroGlassTransparency() => BackColor = Color.Transparent;
 
-        /// <summary>Catches the DWM messages to this window and fires the appropriate event.</summary>
-        /// <param name="m"></param>
-
         /// <summary>Initializes the Form for AeroGlass</summary>
         /// <param name="e">The arguments for this event</param>
         protected override void OnLoad(EventArgs e)
@@ -86,6 +83,8 @@ namespace Microsoft.WindowsAPICodePack.Shell
             }
         }
 
+        /// <summary>Catches the DWM messages to this window and fires the appropriate event.</summary>
+        /// <param name="m">The Windows message to process.</param>
         protected override void WndProc(ref System.Windows.Forms.Message m)
         {
             if (m.Msg == DWMMessages.WM_DWMCOMPOSITIONCHANGED

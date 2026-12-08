@@ -76,6 +76,7 @@ namespace Microsoft.WindowsAPICodePack.Dialogs
 
                     string assemblyLoc = null;
 
+#if NETFRAMEWORK
                     var fiop = new FileIOPermission(PermissionState.None)
                     {
                         AllFiles = FileIOPermissionAccess.PathDiscovery
@@ -89,6 +90,9 @@ namespace Microsoft.WindowsAPICodePack.Dialogs
                     {
                         CodeAccessPermission.RevertAssert();
                     }
+#else
+                    assemblyLoc = typeof(object).Assembly.Location;
+#endif
 
                     string manifestLoc = null;
                     string installDir = null;

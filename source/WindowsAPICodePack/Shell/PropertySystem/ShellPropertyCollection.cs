@@ -116,6 +116,9 @@ namespace Microsoft.WindowsAPICodePack.Shell.PropertySystem
             return Items.Any(p => p.CanonicalName == canonicalName);
         }
 
+        /// <summary>Checks if a property with the given property key is available.</summary>
+        /// <param name="key">The property key.</param>
+        /// <returns><B>True</B> if available, <B>false</B> otherwise.</returns>
         public bool Contains(PropertyKey key) => Items.Any(p => p.PropertyKey == key);
 
         /// <summary>Release the native objects.</summary>
@@ -175,10 +178,5 @@ namespace Microsoft.WindowsAPICodePack.Shell.PropertySystem
                 }
             }
         }
-
-        /// <summary>Checks if a property with the given property key is available.</summary>
-        /// <param name="key">The property key.</param>
-        /// <returns><B>True</B> if available, <B>false</B> otherwise.</returns>
-
     }
 }

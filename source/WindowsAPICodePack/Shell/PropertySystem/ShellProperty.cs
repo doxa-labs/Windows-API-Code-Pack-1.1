@@ -130,21 +130,7 @@ namespace Microsoft.WindowsAPICodePack.Shell.PropertySystem
                         LocalizedMessages.ShellPropertyWrongType, ValueType.Name));
                 }
 
-                if (value is Nullable)
-                {
-                    var t = typeof(T);
-                    var pi = t.GetProperty("HasValue");
-                    if (pi != null)
-                    {
-                        var hasValue = (bool)pi.GetValue(value, null);
-                        if (!hasValue)
-                        {
-                            ClearValue();
-                            return;
-                        }
-                    }
-                }
-                else if (value == null)
+                if (value == null)
                 {
                     ClearValue();
                     return;

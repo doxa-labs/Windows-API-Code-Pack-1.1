@@ -46,11 +46,6 @@ namespace Microsoft.WindowsAPICodePack.ExtendedLinguisticServices
                 return false;
             }
 
-            if (Object.ReferenceEquals(obj, this))
-            {
-                return true;
-            }
-
             if (obj is MappingResultState)
             {
                 return Equals((MappingResultState)obj);
