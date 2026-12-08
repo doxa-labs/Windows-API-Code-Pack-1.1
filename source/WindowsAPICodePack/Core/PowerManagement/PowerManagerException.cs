@@ -1,32 +1,5 @@
 ﻿using System;
 
-/* Unmerged change from project 'Core (netcoreapp3.0)'
-Before:
-using System.Text;
-using System.Runtime.InteropServices;
-After:
-using System.Runtime.InteropServices;
-using System.Text;
-*/
-
-/* Unmerged change from project 'Core (net462)'
-Before:
-using System.Text;
-using System.Runtime.InteropServices;
-After:
-using System.Runtime.InteropServices;
-using System.Text;
-*/
-
-/* Unmerged change from project 'Core (net472)'
-Before:
-using System.Text;
-using System.Runtime.InteropServices;
-After:
-using System.Runtime.InteropServices;
-using System.Text;
-*/
-
 namespace Microsoft.WindowsAPICodePack.ApplicationServices
 {
     /// <summary>This exception is thrown when there are problems with getting piece of data within PowerManager.</summary>
@@ -51,6 +24,9 @@ namespace Microsoft.WindowsAPICodePack.ApplicationServices
         /// <summary>Initializes an exception from serialization info and a context.</summary>
         /// <param name="info">SerializationInfo for the exception.</param>
         /// <param name="context">StreamingContext for the exception.</param>
+#if NET8_0_OR_GREATER
+        [System.Obsolete("This API supports obsolete formatter-based serialization. It should not be called or extended by application code.", DiagnosticId = "SYSLIB0051", UrlFormat = "https://aka.ms/dotnet-warnings/{0}")]
+#endif
         protected PowerManagerException(
             System.Runtime.Serialization.SerializationInfo info,
             System.Runtime.Serialization.StreamingContext context)

@@ -8,32 +8,6 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 
-/* Unmerged change from project 'Shell (net452)'
-Before:
-using Microsoft.WindowsAPICodePack.Shell.Resources;
-using MS.WindowsAPICodePack.Internal;
-After:
-using Microsoft.WindowsAPICodePack.Forms;
-using System.Windows.Media;
-*/
-
-/* Unmerged change from project 'Shell (net462)'
-Before:
-using Microsoft.WindowsAPICodePack.Shell.Resources;
-using MS.WindowsAPICodePack.Internal;
-After:
-using Microsoft.WindowsAPICodePack.Forms;
-using System.Windows.Media;
-*/
-
-/* Unmerged change from project 'Shell (net472)'
-Before:
-using Microsoft.WindowsAPICodePack.Shell.Resources;
-using MS.WindowsAPICodePack.Internal;
-After:
-using Microsoft.WindowsAPICodePack.Forms;
-using System.Windows.Media;
-*/
 using System.Windows.Media;
 
 namespace Microsoft.WindowsAPICodePack.Taskbar
@@ -507,13 +481,8 @@ namespace Microsoft.WindowsAPICodePack.Taskbar
                     // Else (no parent specified), just set the bitmap. It would take over the entire 
                     // application window (would work only if you are a MDI app)
 
-                    // Only set the peek bitmap if it's not null. 
-                    // If it's null (either we didn't get the bitmap or size was 0),
-                    // let DWM handle it
-                    if (hBitmap != null)
-                    {
-                        TabbedThumbnailNativeMethods.SetPeekBitmap(taskbarWindow.WindowToTellTaskbarAbout, hBitmap, taskbarWindow.TabbedThumbnail.DisplayFrameAroundBitmap);
-                    }
+                    // The old "hBitmap != null" test was always true (IntPtr is a value type), so the peek bitmap is always set.
+                    TabbedThumbnailNativeMethods.SetPeekBitmap(taskbarWindow.WindowToTellTaskbarAbout, hBitmap, taskbarWindow.TabbedThumbnail.DisplayFrameAroundBitmap);
 
                     // If the bitmap we have is not coming from the user (i.e. we created it here),
                     // then make sure we delete it as we don't need it now.

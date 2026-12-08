@@ -232,7 +232,9 @@ namespace Microsoft.WindowsAPICodePack.ApplicationServices
                 CoreHelpers.ThrowIfNotXP();
                 return monitorRequired;
             }
+#if NETFRAMEWORK
             [System.Security.Permissions.PermissionSetAttribute(System.Security.Permissions.SecurityAction.Demand, Name = "FullTrust")]
+#endif
             set
             {
                 CoreHelpers.ThrowIfNotXP();
@@ -308,7 +310,9 @@ namespace Microsoft.WindowsAPICodePack.ApplicationServices
 
                 return requestBlockSleep;
             }
+#if NETFRAMEWORK
             [System.Security.Permissions.PermissionSetAttribute(System.Security.Permissions.SecurityAction.Demand, Name = "FullTrust")]
+#endif
             set
             {
                 CoreHelpers.ThrowIfNotXP();

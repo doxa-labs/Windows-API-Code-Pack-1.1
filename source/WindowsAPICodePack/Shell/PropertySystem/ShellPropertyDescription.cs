@@ -1,29 +1,5 @@
 ﻿//Copyright (c) Microsoft Corporation.  All rights reserved.
 
-/* Unmerged change from project 'Shell (net452)'
-Before:
-using System;
-After:
-using MS.WindowsAPICodePack.Internal;
-using System;
-*/
-
-/* Unmerged change from project 'Shell (net462)'
-Before:
-using System;
-After:
-using MS.WindowsAPICodePack.Internal;
-using System;
-*/
-
-/* Unmerged change from project 'Shell (net472)'
-Before:
-using System;
-After:
-using MS.WindowsAPICodePack.Internal;
-using System;
-*/
-
 using MS.WindowsAPICodePack.Internal;
 using System;
 using System.Collections.Generic;

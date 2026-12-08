@@ -6,42 +6,6 @@ using MS.WindowsAPICodePack.Internal;
 using System;
 using System.Diagnostics;
 
-/* Unmerged change from project 'ShellExtensions (net452)'
-Before:
-using MS.WindowsAPICodePack.Internal;
-After:
-using MS.WindowsAPICodePack.Internal;
-using System;
-using System.Diagnostics;
-using System.IO;
-using System.Linq;
-using System.Runtime.InteropServices;
-*/
-
-/* Unmerged change from project 'ShellExtensions (net462)'
-Before:
-using MS.WindowsAPICodePack.Internal;
-After:
-using MS.WindowsAPICodePack.Internal;
-using System;
-using System.Diagnostics;
-using System.IO;
-using System.Linq;
-using System.Runtime.InteropServices;
-*/
-
-/* Unmerged change from project 'ShellExtensions (net472)'
-Before:
-using MS.WindowsAPICodePack.Internal;
-After:
-using MS.WindowsAPICodePack.Internal;
-using System;
-using System.Diagnostics;
-using System.IO;
-using System.Linq;
-using System.Runtime.InteropServices;
-*/
-
 using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices;

@@ -1,38 +1,5 @@
 ﻿using System;
 
-/* Unmerged change from project 'Shell (net452)'
-Before:
-using System.Linq;
-using System.Text;
-using System.Diagnostics;
-After:
-using System.Diagnostics;
-using System.Linq;
-using System.Text;
-*/
-
-/* Unmerged change from project 'Shell (net462)'
-Before:
-using System.Linq;
-using System.Text;
-using System.Diagnostics;
-After:
-using System.Diagnostics;
-using System.Linq;
-using System.Text;
-*/
-
-/* Unmerged change from project 'Shell (net472)'
-Before:
-using System.Linq;
-using System.Text;
-using System.Diagnostics;
-After:
-using System.Diagnostics;
-using System.Linq;
-using System.Text;
-*/
-
 namespace Microsoft.WindowsAPICodePack.Shell
 {
     /// <summary>Provides extension methods for raising events safely.</summary>
