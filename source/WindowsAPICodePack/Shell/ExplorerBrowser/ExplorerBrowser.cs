@@ -124,6 +124,11 @@ namespace Microsoft.WindowsAPICodePack.Controls.WindowsForms
             }
         }
 
+        // The WinForms designer writes PropertyBagName to code only when it differs from the default.
+        private bool ShouldSerializePropertyBagName() => propertyBagName != typeof(ExplorerBrowser).FullName;
+
+        private void ResetPropertyBagName() => PropertyBagName = typeof(ExplorerBrowser).FullName;
+
         /// <summary>The set of selected ShellObjects in the Explorer Browser</summary>
         public ShellObjectCollection SelectedItems
         {

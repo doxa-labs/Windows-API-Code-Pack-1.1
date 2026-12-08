@@ -3,20 +3,21 @@
   <PropertyGroup>
     <AssemblyName>Microsoft.WindowsAPICodePack</AssemblyName>
     <PackageId>Microsoft-Windows10-APICodePack-Core</PackageId>
-    <Version>1.1.8</Version>
-    <VersionPrefix>1.1.8</VersionPrefix>
+    <Version>2.0.0</Version>
+    <VersionPrefix>2.0.0</VersionPrefix>
     <Title>$(AssemblyName)</Title>
-    <Authors>rpastric;contre;dahall;bau-global</Authors>
-    <Company>Microsoft</Company>
-    <Product>Microsoft Windows API Code Pack for .NET Framework</Product>
-    <PackageProjectUrl>https://github.com/bau-global/Windows-API-Code-Pack-1.1</PackageProjectUrl>
+    <Authors>rpastric;contre;dahall;doxa-labs</Authors>
+    <Company>doxa-labs</Company>
+    <Product>Windows API Code Pack (community fork)</Product>
+    <PackageProjectUrl>https://github.com/doxa-labs/Windows-API-Code-Pack-1.1</PackageProjectUrl>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
-    <Description>The Core code for the WindowsAPICodePack. This is an updated version containing all available bug fixes for this code as of 2020-04-09.</Description>
-    <PackageReleaseNotes>https://github.com/bau-global/Windows-API-Code-Pack-1.1/blob/master/CHANGELOG.md</PackageReleaseNotes>
-    <Copyright>Copyright © 2022</Copyright>
+    <Description>Core types for the Windows API Code Pack: TaskDialog, power management, network list, application restart and recovery. Community-maintained fork of the Windows API Code Pack, not affiliated with Microsoft. Supports .NET Framework 4.6.2+ and .NET 8/10 on Windows.</Description>
+    <PackageReleaseNotes>https://github.com/doxa-labs/Windows-API-Code-Pack-1.1/blob/master/CHANGELOG.md</PackageReleaseNotes>
+    <Copyright>Copyright © 2009 Microsoft Corporation, © 2014-2023 contributors, © 2022-2026 doxa-labs</Copyright>
     <NeutralLanguage>en-US</NeutralLanguage>
-    <PackageTags>Microsoft,Windows10,APICodePack,netcore31,net47,net472,net48,net5.0,net6.0</PackageTags>
-    <TargetFrameworks>net47;net472;net48;netcoreapp3.1;net5.0-windows;net6.0-windows</TargetFrameworks>
+    <PackageTags>WindowsAPICodePack;APICodePack;Windows;Win32;Shell;TaskDialog;net10;net8;netframework</PackageTags>
+    <TargetFrameworks>net462;net472;net48;net8.0-windows;net10.0-windows</TargetFrameworks>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <UseWindowsForms>true</UseWindowsForms>
@@ -26,7 +27,7 @@
     <SignAssembly>true</SignAssembly>
     <AssemblyOriginatorKeyFile>ProjectSignKey.snk</AssemblyOriginatorKeyFile>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>    
-    <RepositoryUrl>https://github.com/bau-global/Windows-API-Code-Pack-1.1</RepositoryUrl>
+    <RepositoryUrl>https://github.com/doxa-labs/Windows-API-Code-Pack-1.1</RepositoryUrl>
     <RepositoryType>.git</RepositoryType>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageIcon>icon.png</PackageIcon>
@@ -41,12 +42,6 @@
     <Reference Include="System.Drawing" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
-  </ItemGroup>
-  <ItemGroup>
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="1.1.1">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
   </ItemGroup>
   <ItemGroup>
     <Compile Update="Resources\LocalizedMessages.Designer.cs">
