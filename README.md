@@ -29,6 +29,7 @@
   <a href="#packages">Packages</a> ·
   <a href="#installation">Install</a> ·
   <a href="#usage">Usage</a> ·
+  <a href="https://github.com/doxa-labs/Windows-API-Code-Pack-1.1/wiki"><b>Wiki</b></a> ·
   <a href="#platform-support">Platform support</a> ·
   <a href="#upgrading-from-1x">Upgrading from 1.x</a> ·
   <a href="#release-notes">Release notes</a> ·
@@ -121,6 +122,8 @@ if (PowerManager.IsBatteryPresent)
     Console.WriteLine($"Battery: {PowerManager.BatteryLifePercent}%");
 }
 ```
+
+The **[wiki](https://github.com/doxa-labs/Windows-API-Code-Pack-1.1/wiki)** has a guide for each area: task dialogs, file dialogs, taskbar, shell properties, power and network, sensors, language services and shell extensions.
 
 The [samples](source/Samples) folder has a demo for each area: Explorer browser, jump lists, thumbnail toolbars, sensors, shell properties and more.
 

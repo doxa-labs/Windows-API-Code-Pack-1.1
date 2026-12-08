@@ -29,6 +29,7 @@
   <a href="#paketler">Paketler</a> ·
   <a href="#kurulum">Kurulum</a> ·
   <a href="#kullanım">Kullanım</a> ·
+  <a href="https://github.com/doxa-labs/Windows-API-Code-Pack-1.1/wiki"><b>Wiki</b></a> ·
   <a href="#platform-desteği">Platform desteği</a> ·
   <a href="#1x-sürümünden-geçiş">1.x'ten geçiş</a> ·
   <a href="#sürüm-notları">Sürüm notları</a> ·
@@ -121,6 +122,8 @@ if (PowerManager.IsBatteryPresent)
     Console.WriteLine($"Pil: %{PowerManager.BatteryLifePercent}");
 }
 ```
+
+**[Wiki](https://github.com/doxa-labs/Windows-API-Code-Pack-1.1/wiki)** her alan için bir rehber içerir: task dialog, dosya seçiciler, görev çubuğu, shell özellikleri, güç ve ağ, sensörler, dil servisleri ve shell eklentileri. Wiki İngilizcedir.
 
 [Samples](source/Samples) klasöründe her alan için bir demo var: Explorer browser, jump list, thumbnail toolbar, sensörler, shell özellikleri ve fazlası.
 
