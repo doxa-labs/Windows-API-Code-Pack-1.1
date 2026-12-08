@@ -1,5 +1,3 @@
-<p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
-
 <p align="center">
   <img src="docs/images/logo.png" height="120" alt="Windows API Code Pack">
 </p>
