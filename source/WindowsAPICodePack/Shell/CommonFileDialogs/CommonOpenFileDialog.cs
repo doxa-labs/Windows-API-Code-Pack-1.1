@@ -1,29 +1,5 @@
 //Copyright (c) Microsoft Corporation.  All rights reserved.
 
-/* Unmerged change from project 'Shell (net452)'
-Before:
-using System.Collections;
-After:
-using Microsoft.WindowsAPICodePack.Shell;
-using System.Collections;
-*/
-
-/* Unmerged change from project 'Shell (net462)'
-Before:
-using System.Collections;
-After:
-using Microsoft.WindowsAPICodePack.Shell;
-using System.Collections;
-*/
-
-/* Unmerged change from project 'Shell (net472)'
-Before:
-using System.Collections;
-After:
-using Microsoft.WindowsAPICodePack.Shell;
-using System.Collections;
-*/
-
 using Microsoft.WindowsAPICodePack.Shell;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -59,26 +35,6 @@ namespace Microsoft.WindowsAPICodePack.Dialogs
         /// </summary>
         public bool AllowNonFileSystemItems
         {
-            /* Unmerged change from project 'Shell (net452)'
-            Before:
-                        get { return allowNonFileSystem; }
-            After:
-                        get => allowNonFileSystem; }
-            */
-
-            /* Unmerged change from project 'Shell (net462)'
-            Before:
-                        get { return allowNonFileSystem; }
-            After:
-                        get => allowNonFileSystem; }
-            */
-
-            /* Unmerged change from project 'Shell (net472)'
-            Before:
-                        get { return allowNonFileSystem; }
-            After:
-                        get => allowNonFileSystem; }
-            */
             get => allowNonFileSystem;
             set => allowNonFileSystem = value;
         }
@@ -120,26 +76,6 @@ namespace Microsoft.WindowsAPICodePack.Dialogs
         /// <summary>Gets or sets a value that determines whether the user can select folders or files. Default value is false.</summary>
         public bool IsFolderPicker
         {
-            /* Unmerged change from project 'Shell (net452)'
-            Before:
-                        get { return isFolderPicker; }
-            After:
-                        get => isFolderPicker; }
-            */
-
-            /* Unmerged change from project 'Shell (net462)'
-            Before:
-                        get { return isFolderPicker; }
-            After:
-                        get => isFolderPicker; }
-            */
-
-            /* Unmerged change from project 'Shell (net472)'
-            Before:
-                        get { return isFolderPicker; }
-            After:
-                        get => isFolderPicker; }
-            */
             get => isFolderPicker;
             set => isFolderPicker = value;
         }
@@ -147,26 +83,6 @@ namespace Microsoft.WindowsAPICodePack.Dialogs
         /// <summary>Gets or sets a value that determines whether the user can select more than one file.</summary>
         public bool Multiselect
         {
-            /* Unmerged change from project 'Shell (net452)'
-            Before:
-                        get { return multiselect; }
-            After:
-                        get => multiselect; }
-            */
-
-            /* Unmerged change from project 'Shell (net462)'
-            Before:
-                        get { return multiselect; }
-            After:
-                        get => multiselect; }
-            */
-
-            /* Unmerged change from project 'Shell (net472)'
-            Before:
-                        get { return multiselect; }
-            After:
-                        get => multiselect; }
-            */
             get => multiselect;
             set => multiselect = value;
         }

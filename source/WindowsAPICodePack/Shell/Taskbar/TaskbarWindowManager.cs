@@ -8,32 +8,6 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 
-/* Unmerged change from project 'Shell (net452)'
-Before:
-using Microsoft.WindowsAPICodePack.Shell.Resources;
-using MS.WindowsAPICodePack.Internal;
-After:
-using Microsoft.WindowsAPICodePack.Forms;
-using System.Windows.Media;
-*/
-
-/* Unmerged change from project 'Shell (net462)'
-Before:
-using Microsoft.WindowsAPICodePack.Shell.Resources;
-using MS.WindowsAPICodePack.Internal;
-After:
-using Microsoft.WindowsAPICodePack.Forms;
-using System.Windows.Media;
-*/
-
-/* Unmerged change from project 'Shell (net472)'
-Before:
-using Microsoft.WindowsAPICodePack.Shell.Resources;
-using MS.WindowsAPICodePack.Internal;
-After:
-using Microsoft.WindowsAPICodePack.Forms;
-using System.Windows.Media;
-*/
 using System.Windows.Media;
 
 namespace Microsoft.WindowsAPICodePack.Taskbar

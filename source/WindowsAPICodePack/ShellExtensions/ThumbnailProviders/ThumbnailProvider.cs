@@ -6,42 +6,6 @@ using Microsoft.WindowsAPICodePack.Taskbar;
 using System;
 using System.Drawing;
 
-/* Unmerged change from project 'ShellExtensions (net452)'
-Before:
-using Microsoft.WindowsAPICodePack.Taskbar;
-After:
-using Microsoft.WindowsAPICodePack.Taskbar;
-using System;
-using System.Drawing;
-using System.IO;
-using System.Linq;
-using System.Runtime.InteropServices;
-*/
-
-/* Unmerged change from project 'ShellExtensions (net462)'
-Before:
-using Microsoft.WindowsAPICodePack.Taskbar;
-After:
-using Microsoft.WindowsAPICodePack.Taskbar;
-using System;
-using System.Drawing;
-using System.IO;
-using System.Linq;
-using System.Runtime.InteropServices;
-*/
-
-/* Unmerged change from project 'ShellExtensions (net472)'
-Before:
-using Microsoft.WindowsAPICodePack.Taskbar;
-After:
-using Microsoft.WindowsAPICodePack.Taskbar;
-using System;
-using System.Drawing;
-using System.IO;
-using System.Linq;
-using System.Runtime.InteropServices;
-*/
-
 using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices;
