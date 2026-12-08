@@ -40,13 +40,13 @@
 
 ### Paketler
 
-| Paket | Ne verir | İndirme |
-| :-- | :-- | :-- |
-| [Microsoft-Windows10-APICodePack-Core](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Core) | `TaskDialog`, güç ve pil durumu, ağ listesi, uygulama yeniden başlatma ve kurtarma | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Core?label=&color=004880" alt=""> |
-| [Microsoft-Windows10-APICodePack-Shell](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Shell) | Dosya ve klasör seçiciler, bilinen klasörler, shell nesneleri ve özellikleri, kitaplıklar, görev çubuğunda ilerleme ve jump list, Explorer browser kontrolü | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Shell?label=&color=004880" alt=""> |
-| [Microsoft-Windows10-APICodePack-ShellExtensions](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ShellExtensions) | .NET ile önizleme ve küçük resim (thumbnail) eklentisi yazma | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-ShellExtensions?label=&color=004880" alt=""> |
-| [Microsoft-Windows10-APICodePack-Sensors](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Sensors) | Windows Sensor API: ışık, hareket ve diğer sensörler | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Sensors?label=&color=004880" alt=""> |
-| [Microsoft-Windows10-APICodePack-ExtendedLinguisticServices](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices) | Dil tanıma, yazı sistemi tanıma ve harf çevirisi (transliteration) | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices?label=&color=004880" alt=""> |
+| Paket | Ne verir | Sürüm | İndirme |
+| :-- | :-- | :-- | :-- |
+| [Microsoft-Windows10-APICodePack-Core](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Core) | `TaskDialog`, güç ve pil durumu, ağ listesi, uygulama yeniden başlatma ve kurtarma | <img src="https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-Core?label=&color=004880" alt=""> | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Core?label=&color=004880" alt=""> |
+| [Microsoft-Windows10-APICodePack-Shell](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Shell) | Dosya ve klasör seçiciler, bilinen klasörler, shell nesneleri ve özellikleri, kitaplıklar, görev çubuğunda ilerleme ve jump list, Explorer browser kontrolü | <img src="https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-Shell?label=&color=004880" alt=""> | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Shell?label=&color=004880" alt=""> |
+| [Microsoft-Windows10-APICodePack-ShellExtensions](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ShellExtensions) | .NET ile önizleme ve küçük resim (thumbnail) eklentisi yazma | <img src="https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-ShellExtensions?label=&color=004880" alt=""> | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-ShellExtensions?label=&color=004880" alt=""> |
+| [Microsoft-Windows10-APICodePack-Sensors](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Sensors) | Windows Sensor API: ışık, hareket ve diğer sensörler | <img src="https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-Sensors?label=&color=004880" alt=""> | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Sensors?label=&color=004880" alt=""> |
+| [Microsoft-Windows10-APICodePack-ExtendedLinguisticServices](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices) | Dil tanıma, yazı sistemi tanıma ve harf çevirisi (transliteration) | <img src="https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices?label=&color=004880" alt=""> | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices?label=&color=004880" alt=""> |
 
 Shell, ShellExtensions, Sensors ve ExtendedLinguisticServices, Core paketini kendisi ekler.
 

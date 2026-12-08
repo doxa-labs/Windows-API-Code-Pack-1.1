@@ -40,13 +40,13 @@
 
 ### Packages
 
-| Package | What it gives you | Downloads |
-| :-- | :-- | :-- |
-| [Microsoft-Windows10-APICodePack-Core](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Core) | `TaskDialog`, power and battery status, network list, application restart and recovery | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Core?label=&color=004880" alt=""> |
-| [Microsoft-Windows10-APICodePack-Shell](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Shell) | Common file and folder dialogs, known folders, shell objects and properties, libraries, taskbar progress and jump lists, Explorer browser control | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Shell?label=&color=004880" alt=""> |
-| [Microsoft-Windows10-APICodePack-ShellExtensions](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ShellExtensions) | Write preview handlers and thumbnail providers in .NET | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-ShellExtensions?label=&color=004880" alt=""> |
-| [Microsoft-Windows10-APICodePack-Sensors](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Sensors) | Windows Sensor API: light, motion and other sensors | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Sensors?label=&color=004880" alt=""> |
-| [Microsoft-Windows10-APICodePack-ExtendedLinguisticServices](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices) | Language detection, script detection and transliteration | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices?label=&color=004880" alt=""> |
+| Package | What it gives you | Version | Downloads |
+| :-- | :-- | :-- | :-- |
+| [Microsoft-Windows10-APICodePack-Core](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Core) | `TaskDialog`, power and battery status, network list, application restart and recovery | <img src="https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-Core?label=&color=004880" alt=""> | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Core?label=&color=004880" alt=""> |
+| [Microsoft-Windows10-APICodePack-Shell](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Shell) | Common file and folder dialogs, known folders, shell objects and properties, libraries, taskbar progress and jump lists, Explorer browser control | <img src="https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-Shell?label=&color=004880" alt=""> | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Shell?label=&color=004880" alt=""> |
+| [Microsoft-Windows10-APICodePack-ShellExtensions](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ShellExtensions) | Write preview handlers and thumbnail providers in .NET | <img src="https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-ShellExtensions?label=&color=004880" alt=""> | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-ShellExtensions?label=&color=004880" alt=""> |
+| [Microsoft-Windows10-APICodePack-Sensors](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Sensors) | Windows Sensor API: light, motion and other sensors | <img src="https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-Sensors?label=&color=004880" alt=""> | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Sensors?label=&color=004880" alt=""> |
+| [Microsoft-Windows10-APICodePack-ExtendedLinguisticServices](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices) | Language detection, script detection and transliteration | <img src="https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices?label=&color=004880" alt=""> | <img src="https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices?label=&color=004880" alt=""> |
 
 Shell, ShellExtensions, Sensors and ExtendedLinguisticServices bring in Core by themselves.
 
