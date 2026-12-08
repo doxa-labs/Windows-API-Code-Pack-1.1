@@ -1,3 +1,13 @@
+### 2023-06-11 (upstream: contre/Windows-API-Code-Pack-1.1, Microsoft-WindowsAPICodePack-* packages)  
+**Core 1.1.5**  
+**Shell 1.1.5**  
+**ShellExtensions 1.1.5**  
+**Sensors 1.1.5**  
+**ExtendedLinguisticServices 1.1.5**  
+- Fix TaskDialog.DefaultButton property is ignored
+- remove first dot in extension
+- update list of available target frameworks
+
 ### 2022-06-14  
 **Core 1.1.6**  
 **Shell 1.1.6**  
